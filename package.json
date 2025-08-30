@@ -1,0 +1,16 @@
+{
+  "name": "okta_spa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@okta/okta-auth-js": "^7.14.0",
+    "@okta/okta-signin-widget": "^7.34.3"
+  }
+}
